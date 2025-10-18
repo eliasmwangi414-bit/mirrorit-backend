@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirroit - Custom Mirrors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Mirroit</a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Reflect Your Style</h1>
+        <p>Premium custom mirrors for homes, studios, and businesses. Designed, delivered, and installed by experts.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="shop.html">Shop Mirrors</a>
+          <a class="btn ghost" href="#features">Why Mirroit</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="feature">
+        <div class="icon">🪞</div>
+        <h3>Custom Fit</h3>
+        <p>Made-to-measure mirrors tailored to your space and style.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🛠️</div>
+        <h3>Pro Installation</h3>
+        <p>Certified installers ensure a flawless, secure finish.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">⚡</div>
+        <h3>Fast Turnaround</h3>
+        <p>Streamlined process from order to installation.</p>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <div class="highlight-inner">
+        <h2>Popular Picks</h2>
+        <div id="popularGrid" class="product-grid"></div>
+        <div class="center">
+          <a class="btn secondary" href="shop.html">Browse All</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Mirroit. All rights reserved.</p>
+  </footer>
+</body>
+</html>
